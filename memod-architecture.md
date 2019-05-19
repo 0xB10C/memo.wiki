@@ -1,5 +1,5 @@
-![memod architecture ](https://i.imgur.com/s83RBgs.png)
+![memod architecture ](https://i.imgur.com/RbwZv5G.png)
 
 [View on plectica.com](https://www.plectica.com/maps/J60R8ALA9)
 
-> last updated 2019-05-16
+> last updated 2019-05-19
